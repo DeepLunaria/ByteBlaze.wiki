@@ -37,7 +37,7 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 **5. After completion of the installation process, click Close and restart.**
 
-##### Guide source: https://www.simplilearn.com/tutorials/docker-tutorial/install-docker-on-windows
+**Guide source: https://www.simplilearn.com/tutorials/docker-tutorial/install-docker-on-windows**
 
 ---
 
@@ -119,7 +119,7 @@ Example Output:
            └─10113 docker-containerd --config /var/run/docker/containerd/containerd.toml
 ```
 
-##### Guide source: https://viblo.asia/p/how-to-install-docker-on-ubuntu-RnB5pmJ7KPG
+**Guide source: https://viblo.asia/p/how-to-install-docker-on-ubuntu-RnB5pmJ7KPG**
 
 ### **4. Install Dreamvast using Docker 🐋:**
 
@@ -143,7 +143,7 @@ docker run -d cylane
 
 ---
 
-#### Basic commands:
+### ⚙️ Basic commands:
 
 **1. To build the docker container, using the following command: (Please remove the [] when you type the name)**
 
