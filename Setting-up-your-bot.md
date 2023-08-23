@@ -165,5 +165,3 @@ bar: ${NODE_AUTH}
 
 4. After that, save your `application.yml` in your bot source dir
 5. Now, type `Start.bat` or `./Start.bat` to run your bot
-
-Enjoy your bot!!!
