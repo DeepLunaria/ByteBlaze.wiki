@@ -1,4 +1,4 @@
-### **1. What is Docker 🐋?**
+### **1. What is Docker?**
 
 Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure so you can deliver software quickly. With Docker, you can manage your infrastructure in the same ways you manage your applications. By taking advantage of Docker’s methodologies for shipping, testing, and deploying code quickly, you can significantly reduce the delay between writing code and running it in production.
 
@@ -17,7 +17,7 @@ Docker is an open platform for developing, shipping, and running applications. D
 - Advances Quickly
 - Learning Curve
 
-### **3. Install Docker 🐋:**
+### **3. Install Docker:**
 
 ---
 
@@ -121,7 +121,7 @@ Example Output:
 
 **Guide source: https://viblo.asia/p/how-to-install-docker-on-ubuntu-RnB5pmJ7KPG**
 
-### **4. Install Dreamvast using Docker 🐋:**
+### **4. Install Dreamvast using Docker:**
 
 ---
 
