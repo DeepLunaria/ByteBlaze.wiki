@@ -45,7 +45,7 @@
 > * If you follow correctly, they will send your email with their credentials
 > * Save that for later use.
 
-## Download bot source code
+## Download bot source code, config and run bot
 1. Open cmd
 2. Type all this command:
 ```
