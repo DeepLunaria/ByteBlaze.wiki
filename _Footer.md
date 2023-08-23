@@ -1,4 +1,4 @@
-## Thanks for reading! Below are my social media!
+**Thanks for reading! Below are my social media!**
 
 - [x] **Discord:** rainyxeon
 - [x] **Facebook:** https://www.facebook.com/rainy.xeon/
