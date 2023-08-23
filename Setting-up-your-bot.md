@@ -158,8 +158,7 @@ NODE_AUTH=foo
 bar: ${NODE_AUTH}
 ```
 
-### Output: { bar: foo }
-
+ Output: { bar: foo }
 
 </p>
 </details>
