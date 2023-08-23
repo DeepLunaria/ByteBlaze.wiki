@@ -10,7 +10,7 @@
 > * If you want to use MongoDB, register this page [512mb]: https://www.mongodb.com/cloud/atlas/register
 > * If you want to use MySQL, you can check this free register [5mb]: https://www.freemysqlhosting.net
 
-## Database
+## Database (If you nether use MongoDB nor MySQL, skip this step)
 #### MongoDB
 **-------------------- Local --------------------**
 > * After you install `MongoDB`, open `MongoDBCompass`
