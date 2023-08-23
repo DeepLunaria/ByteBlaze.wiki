@@ -1,4 +1,4 @@
-## Setting up enviroment
+## 🎛️ Setting up enviroment
 **1. You need to download this tool below (some is optional):**
 > * Node.js Version 16.6.0+ [Download](https://nodejs.org/en/download/)
 > * Discord Bot Token [Guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot)
@@ -11,8 +11,8 @@
 > * If you want to use MongoDB, register this page [512mb]: https://www.mongodb.com/cloud/atlas/register
 > * If you want to use MySQL, you can check this free register [5mb]: https://www.freemysqlhosting.net
 
-## Database (If you nether use MongoDB nor MySQL, skip this step)
-#### MongoDB
+## 💾 Database (If you nether use MongoDB nor MySQL, skip this step)
+#### 🍃 MongoDB
 **-------------------- Local --------------------**
 > * After you install `MongoDB`, open `MongoDBCompass`
 > * Click on `Save and Connect`
@@ -30,7 +30,7 @@
 > * Scroll down and copy the connection string (Note: Replace `<password>` with your user password, do not include `<>`)
 > * After you copy the connection string, save it for later. You will need this later
 
-#### MySQL
+#### 🐬 MySQL
 **-------------------- Local --------------------**
 > * After you install `MySQL`, go to cmd
 > * Type: `mysql -u root -p`
@@ -45,7 +45,7 @@
 > * If you follow correctly, they will send your email with their credentials
 > * Save that for later use.
 
-## Download bot source code, config and run bot
+## 🛠️ Download bot source code, config and run bot
 1. Open cmd
 2. Type all this command:
 ```
