@@ -51,5 +51,3 @@ For my infomations, please inbox me via this method:
 - Discord: rainyxeon
 - Facebook: https://www.facebook.com/rainy.xeon/
 - Email: xeondev@xeondex.onmicrosoft.com
-
-# Thanks for reading!
