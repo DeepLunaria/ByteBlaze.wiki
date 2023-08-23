@@ -31,6 +31,16 @@
 
 #### MySQL
 **-------------------- Local --------------------**
-> * After you install `MySQL`
+> * After you install `MySQL`, go to cmd
+> * Type: `mysql -u root -p`
+> * Type your password
+> * After that, use this command to create your database: `CREATE DATABASE <your_db_name>;` (Note: Replace `<your_db_name>` with your name whatever you want, do not include `<>`)
+> * Then, save the db name for use later
 
 **-------------------- www.freemysqlhosting.net --------------------**
+> * After done every register, go to `MySQL Hosting`
+> * Follow their introduction and click `Complete my registration`
+> * Click `Start new database` (This will take a while for their setting up)
+> * If you follow correctly, they will send your email with their credentials
+> * Save that for later use.
+
