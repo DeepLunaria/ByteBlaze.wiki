@@ -7,8 +7,8 @@
 > * MySQL [Download](https://dev.mysql.com/downloads/mysql/) (Optional)
 
 **2. Next, you need to register a database (If you don't want to use connection db or already have installed MongoDB or MySQL above, skip this step)**
-> * If you want to use MongoDB, register this page [512mb]: [https://www.mongodb.com/cloud/atlas/register](https://www.mongodb.com/cloud/atlas/register)
-> * If you want to use MySQL, you can check this free register [5mb]: [https://www.freemysqlhosting.net/](https://www.freemysqlhosting.net/)
+> * If you want to use MongoDB, register this page [512mb]: https://www.mongodb.com/cloud/atlas/register
+> * If you want to use MySQL, you can check this free register [5mb]: https://www.freemysqlhosting.net
 
 ## Database
 #### MongoDB
