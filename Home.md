@@ -51,3 +51,10 @@ For my infomations, please inbox me via this method:
 - Discord: rainyxeon
 - Facebook: https://www.facebook.com/rainy.xeon/
 - Email: xeondev@xeondex.onmicrosoft.com
+
+## Pages
+- Home: https://github.com/RainyXeon/ByteBlaze/wiki
+- Setting up your bot: https://github.com/RainyXeon/ByteBlaze/wiki/1.-Setting-up-your-bot
+- Docker: https://github.com/RainyXeon/ByteBlaze/wiki/2.-Docker
+- [OPTIONAL] Docker all in one hosting command: https://github.com/RainyXeon/ByteBlaze/wiki/3.-%5BOPTIONAL%5D-Docker-all-in-one-hosting-command
+- [BETA] Websocket: https://github.com/RainyXeon/ByteBlaze/wiki/3.-%5BOPTIONAL%5D-Docker-all-in-one-hosting-command
