@@ -40,6 +40,7 @@ This wiki will explain all websocket apis and how to setup bot correctly
 - [x] Mysql
 - [x] Mongo DB
 - [x] JSON
+- [x] Postgres
 
 
 ## 💎 Donate and Support
