@@ -104,3 +104,7 @@ If you have installed git, follow all the step below:
 4: Reinstall / Rebuild the bot and enjoy.
 
 If you don't use git, you will have to delete all the ByteBlaze folder and install latest one
+
+## 6. Why sometimes Spotify not working properly?
+
+Spotify have stream restrictions, so the audio that you heard is actually from YouTube. So if the track is not available in YouTube but exist in Spotify, it can't play. This is from lavalink side
